@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**subhajitbhakat17-del/subhajitbhakat17-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Subhajit 👋
 
-Here are some ideas to get you started:
+🎓 First-year Mathematics and Computing student at IIT (ISM) Dhanbad, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 📚 Interested in Mathematics, Computer Science and Problem Solving.
+- 💻 Learning Python and scientific computing.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Interested in Open Source Development.
+- 🎯 Working towards contributing to real-world software projects.
+
+## Technical Skills
+- Programming: Python, C 
+- Mathematics: Linear Algebra, Calculus, Discrete Mathematics
+- Tools: Git, GitHub 
+
+## Currently Learning
+- Data Structures and Algorithms
+- NumPy and Pandas
+- Git and Open Source Contribution
+- Machine Learning Fundamentals
+
+## Projects
+My projects will be listed here as I complete them.
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/subhajit-bhakat-5a5a45425
